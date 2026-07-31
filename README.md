@@ -1,4 +1,6 @@
-# CFUcalc v1.0 
+# CFUcalc
+
+### Current Version: 1.1
 
 A Python-based Colony Forming Unit (CFU) calculator for microbiologists.
 
@@ -10,7 +12,7 @@ A Python-based Colony Forming Unit (CFU) calculator for microbiologists.
 - Validates user input before performing calculations.
 
 
-## Python Features Used
+## Python Concepts Used
 
 - User input (`input()`)
 - Conditional statements (`if`, `elif`, `else`)
@@ -29,12 +31,25 @@ Enter a valid plate count, dilution factor, and inoculum volume, pressing Enter 
 
 ### Welcome screen
 
-<img width="1145" height="153" alt="CFUcalc_1 0 screenshot" src="https://github.com/user-attachments/assets/29525e8f-2e54-4478-ba37-2d57d5d40ac7" />
+<img width="1157" height="253" alt="CFUcalc v1 1screenshot" src="https://github.com/user-attachments/assets/3b723103-e620-4773-92a2-987aa6d01fff" />
+
 
 ### Demo
 
-<img width="1156" height="472" alt="CFUcalc_v1 0gif" src="https://github.com/user-attachments/assets/2e277dbf-2f9b-4d28-83ff-6ceef4cca736" />
+<img width="1146" height="452" alt="CFUcalc v1 1demo" src="https://github.com/user-attachments/assets/2a13668a-6249-435a-9b14-3ed2e0a799ee" />
 
+## Benchmark
+
+**Objective:** Compare the time required to calculate CFU/mL values for 10 samples using **CFUcalc** and a **Casio fx Series scientific calculator**. Each method was tested three times, and the average time was calculated.
+
+| Method                                  | Run 1 | Run 2 | Run 3 | Average |
+| --------------------------------------- | ----: | ----: | ----: | ------: |
+| CFUcalc                                 | 83 s  | 82 s  | 81 s  | **82.0 s** |
+| Scientific Calculator (Casio fx Series) | 108 s | 114 s | 101 s | **107.67 s** |
+
+CFUcalc completed the calculations in **82.0 seconds** on average, compared with **107.67 seconds** using a Casio fx Series scientific calculator, representing an approximate **24%** reduction in calculation time.
+
+> **Note:** For larger datasets (approximately 50 or more samples), spreadsheet software such as Microsoft Excel would generally be a more practical choice than performing calculations individually with a scientific calculator.
 
 ## Future Improvements
 
